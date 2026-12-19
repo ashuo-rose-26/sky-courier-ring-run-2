@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sky Courier: Ring Run</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="sky" width="1280" height="720" aria-label="Sky Courier flight game canvas"></canvas>
+  <section id="menu" class="panel">
+    <p class="kicker">ASHUO AIR POST · EST. TODAY</p>
+    <h1>Sky Courier<br><span>Ring Run</span></h1>
+    <p class="lede">Thread the golden rings over river, pine and snowline,
+      mind your fuel and hull, then bring the little mail plane home to the strip.</p>
+    <div id="missions" role="group" aria-label="Choose a sortie"></div>
+    <p class="controls">
+      <b>Mouse</b> steer · <b>W/S</b> throttle · <b>A/D</b> bank · <b>↑/↓</b> pitch ·
+      <b>B</b> brake · <b>G</b> gear · <b>E</b> drop parcel · <b>C</b> camera · <b>P</b> pause · <b>R</b> restart
+    </p>
+    <p class="hint">Kiss the rim of a ring for a bonus. Centre it for a bigger one. Chain rings to raise the chime.</p>
+  </section>
+  <section id="debrief" class="panel hidden" aria-live="polite"></section>
+  <div id="toast" class="hidden" aria-live="polite"></div>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
